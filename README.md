@@ -131,7 +131,7 @@ python analysis/python/reproduce_all.py
 python -m unittest discover -s tests -v
 ```
 
-The workflow logic, pseudocode, failure conditions, and data lineage are documented in [`docs/reproducible-workflow.md`](docs/reproducible-workflow.md). Concrete programming/data-science evidence is indexed in [`docs/computing-competency-evidence.md`](docs/computing-competency-evidence.md). Python is the continuously tested reference implementation; R and Stata demonstrate portability without changing the evidentiary claims.
+The workflow logic, pseudocode, failure conditions, and data lineage are documented in [`docs/reproducible-workflow.md`](docs/reproducible-workflow.md). Python is the tested reference implementation; R and Stata demonstrate portability without changing the evidentiary claims.
 
 ## Evidence still required before confirmatory interpretation
 
