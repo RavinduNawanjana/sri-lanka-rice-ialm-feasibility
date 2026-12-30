@@ -40,7 +40,9 @@ The final outcome workbook contains all combinations of:
 
 This gives **2 x 2 x 4 x 2 = 32 observed plot records**. The important qualification is that 32 observations are not automatically 32 independent experimental units for every factor. The proposal schematic appears hierarchical: large tillage sections, irrigation sections nested within tillage, and nutrient-treatment plots within those sections. The supplied outcome table has no block identifier, whole-plot identifier, or randomization map. Consequently, standard plot-level three-way ANOVA may overstate the precision of tillage and irrigation effects if those factors were not independently replicated at their assignment level. See [`docs/experimental-design.md`](docs/experimental-design.md) and [`docs/statistical-identification.md`](docs/statistical-identification.md).
 
-![Reconstructed design hierarchy](figures/design_schematic.svg)
+![Layout of the rice field study](figures/design_schematic.svg)
+
+**Figure 1.** Layout of the rice field study, based on the study proposal. Each of the two tillage sections (L1, L2) contains two irrigation sections (IR1, IR2), and each irrigation section contains eight plots, with two replicates (R1, R2) of four nutrient treatments (F1 to F4). Plot order is illustrative and was not taken from a surveyed field map. The nutrient treatments are working definitions, described in the next section.
 
 ## What F1-F4 mean, and what remains unresolved
 
