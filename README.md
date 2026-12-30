@@ -25,7 +25,7 @@ The analysis is organised around four questions.
 
 The agronomic hypotheses are deliberately separated from the GHG hypotheses. For dry yield, the primary current estimands are the contrasts among coded tillage, irrigation, and nutrient treatments, conditional on recovery of the correct assignment units. For GHG outcomes, the prospective hypothesis is that AWD may reduce seasonal CH4 relative to normal irrigation, while N2O can move in the opposite direction; the sign and magnitude of total climate impact must therefore be measured rather than assumed. Reduced tillage and nutrient management are likewise treated as empirical treatment dimensions, not predetermined mitigation successes.
 
-No crop-rotation treatment is encoded in the 32-row outcome dataset, and crop rotation is not introduced as a study factor in this reconstruction. Full hypotheses and decision rules are in [`docs/research-questions-hypotheses.md`](docs/research-questions-hypotheses.md).
+No crop-rotation treatment is encoded in the 32-row outcome dataset, and crop rotation is not introduced as a study factor in this reconstruction. Chickpea was grown between the two rice seasons (Maha and Yala) but was not a treatment in the trial. Full hypotheses and decision rules are in [`docs/research-questions-hypotheses.md`](docs/research-questions-hypotheses.md).
 
 ## Experimental reconstruction
 
